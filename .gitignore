@@ -1,0 +1,20 @@
+# Certificados
+certs/*.crt
+certs/*.key
+
+# Backups
+*.dump
+*.sql.bak
+backup_pg.dump
+backup_mysql.sql
+
+# Python
+__pycache__/
+*.pyc
+
+# Entornos virtuales
+venv/
+.env
+
+# Sistemas Linux
+*.swp
